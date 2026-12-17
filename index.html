@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Student Register Form</h2>
+        <form id="registrationForm">
+            <label>Student Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+            <span class="error" id="nameError"></span>
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your mail id">
+            <span class="error" id="emailError"></span>
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter password">
+            <span class="error" id="passwordError"></span>
+            <label>Confirm Password</label>
+            <input type="password" id="confirmpassword" placeholder="Confirm password">
+            <span class="error" id="confirmpasswordError"></span>
+            <label>Phone number</label>
+            <input type="text" id="phone" placeholder="Enter 10 digit phone number">
+            <span class="error" id="phoneError"></span>
+            <button type="submit">Register</button>
+            <p id="successMessage"></p>
+        </form>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
